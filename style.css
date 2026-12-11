@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #17243c;
+}
+
+.navbar {
+    background: #101c35;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+}
+
+.btn-primary {
+    background: #2674ed;
+    border-color: #2674ed;
+}
+
+.btn-primary:hover {
+    background: #1559c5;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101c35, #183b70);
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-tag {
+    color: #70b5ff;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: 800;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: #55a5ff;
+}
+
+.hero p {
+    color: #d1d9e8;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.security-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 45px 25px;
+    text-align: center;
+}
+
+.shield {
+    font-size: 85px;
+    margin-bottom: 20px;
+}
+
+.security-status {
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 14px;
+}
+
+.status-dot {
+    display: inline-block;
+    height: 9px;
+    width: 9px;
+    background: #37d98a;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+.services h2,
+.about-section h2 {
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.services p,
+.about-section p {
+    color: #68758a;
+    line-height: 1.7;
+}
+
+.service-card {
+    height: 100%;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(20,40,80,0.06);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.service-card h4 {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.about-section {
+    background: #eaf1fc;
+}
+
+.about-section p {
+    max-width: 700px;
+    margin: auto;
+}
+
+footer {
+    background: #101c35;
+    color: white;
+    padding: 35px 0;
+}
+
+footer p {
+    color: #bdc8da;
+    font-size: 14px;
+}
+
+@media(max-width: 768px) {
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
